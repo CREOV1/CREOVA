@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090d">
+  <title>CREOVA — Create anything. Make it yours.</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #09090d;
+      color: #f7f7fb;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      height: 76px;
+      padding: 0 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #25252e;
+    }
+    .logo {
+      font-size: 25px;
+      font-weight: 900;
+      letter-spacing: 3px;
+    }
+    nav { display: flex; gap: 22px; align-items: center; }
+    a { color: #aaaab8; text-decoration: none; font-size: 14px; }
+    a:hover { color: white; }
+    .login {
+      border: 1px solid #555565;
+      border-radius: 9px;
+      padding: 10px 17px;
+      color: white;
+    }
+    .hero {
+      text-align: center;
+      padding: 100px 20px 80px;
+      background: radial-gradient(ellipse at 50% 0%, #33235c 0%, #09090d 65%);
+    }
+    .tag {
+      color: #bda4ff;
+      letter-spacing: 3px;
+      font-size: 12px;
+    }
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.1;
+      margin: 25px 0;
+      letter-spacing: -3px;
+    }
+    h1 span { color: #ad8aff; }
+    .hero p {
+      color: #aaaab8;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+    .actions { margin-top: 35px; }
+    .btn {
+      display: inline-block;
+      padding: 15px 25px;
+      border-radius: 10px;
+      margin: 6px;
+      font-weight: bold;
+      background: #9567ef;
+      color: white;
+    }
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid #555565;
+    }
+    main { padding: 55px 7%; }
+    .section-title { font-size: 26px; margin-bottom: 10px; }
+    .sub { color: #888895; margin-bottom: 30px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #15151d;
+      border: 1px solid #292934;
+      border-radius: 15px;
+      padding: 25px;
+      min-height: 170px;
+    }
+    .symbol { font-size: 32px; }
+    .card h3 { margin-bottom: 8px; }
+    .card p { color: #9292a1; font-size: 14px; line-height: 1.6; }
+    .search {
+      width: min(500px, 90%);
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #444452;
+      background: #15151d;
+      color: white;
+      margin-top: 28px;
+      font-size: 15px;
+    }
+    footer {
+      text-align: center;
+      border-top: 1px solid #25252e;
+      padding: 30px;
+      color: #777784;
+      font-size: 13px;
+    }
+    @media(max-width:600px) {
+      header { padding: 0 5%; }
+      nav { gap: 10px; }
+      nav a { font-size: 12px; }
+      .logo { font-size: 20px; }
+      .hero { padding-top: 75px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">CREOVA.</div>
+    <nav>
+      <a href="#explore">Explore</a>
+      <a href="#market">Market</a>
+      <a href="#about">About</a>
+      <a class="login" href="#account">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="tag">THE CREATIVE MARKETPLACE</div>
+    <h1>Create anything.<br><span>Make it yours.</span></h1>
+    <p>
+      Discover ideas. Share creativity.<br>
+      Make something uniquely yours.
+    </p>
+    <div class="actions">
+      <a class="btn" href="#explore">Explore creations →</a>
+      <a class="btn secondary" href="#about">Learn more</a>
+    </div>
+    <br>
+    <input class="search" type="search" placeholder="Search designs, templates, creators...">
+  </section>
+
+  <main>
+    <section id="explore">
+      <h2 class="section-title">Explore CREOVA</h2>
+      <p class="sub">A world full of creative possibilities.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="symbol">🎨</div>
+          <h3>Digital Art</h3>
+          <p>Discover original artwork and creative ideas.</p>
+        </div>
+        <div class="card">
+          <div class="symbol">📐</div>
+          <h3>Templates</h3>
+          <p>Find designs and templates for your projects.</p>
+        </div>
+        <div class="card">
+          <div class="symbol">✨</div>
+          <h3>DESIGN DNA</h3>
+          <p>Explore new creative possibilities through remixes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="market" style="margin-top:65px">
+      <h2 class="section-title">Marketplace</h2>
+      <p class="sub">Amazing creations. All in one place.</p>
+      <div class="card">
+        <div class="symbol">🚀</div>
+        <h3>Something great is coming.</h3>
+        <p>The CREOVA marketplace is being prepared.</p>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:65px">
+      <h2 class="section-title">Create without limits.</h2>
+      <p class="sub">CREOVA connects creators and ideas around the world.</p>
+    </section>
+
+    <section id="account" style="margin-top:65px">
+      <h2 class="section-title">Your creative journey starts here.</h2>
+      <p class="sub">Account registration and login are coming soon.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 CREOVA. Create anything. Make it yours.</footer>
+</body>
+</html>
